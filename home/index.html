@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Facebook Clone</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- nav header -->
+    <nav class="navbar fixed-top navbar-expand-lg navbar-light bg-white shadow-sm">
+        <div class="container-fluid px-3">
+            
+            <!-- left section: logo & search -->
+            <div class="d-flex align-items-center">
+                <a href="#" class="navbar-brand me-3">
+                    <i class="fab fa-facebook text-primary fs-2"></i>
+                </a>
+                <div class="search-box">
+                    <i class="fas fa-search search-icon"></i>
+                    <input type="text" class="form-control" placeholder="Search Facebook">
+                </div>
+            </div>
+
+            <!-- center section: main navigation -->
+            <div class="nav-center d-none d-lg-flex">
+                <a href="#" class="nav-link-center active">
+                    <i class="fas fa-home"></i>
+                </a>
+                <a href="#" class="nav-link-center">
+                    <i class="fas fa-tv"></i>
+                </a>
+                <a href="#" class="nav-link-center">
+                    <i class="fas fa-store"></i>
+                </a>
+                <a href="#" class="nav-link-center">
+                    <i class="fas fa-user-friends"></i>
+                </a>
+                <a href="#" class="nav-link-center">
+                    <i class="fas fa-gamepad"></i>
+                </a>
+            </div>
+
+            <!-- right section: profile settings -->
+            <div class="d-flex align-items-center gap-2">
+                <div class="profile-name d-none d-md-flex align-items-center me-2">
+                    <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="Profile" class="rounded-circle me-2">
+                    <span class="fw-semibold">Ali Hassan</span>
+                </div>
+                <button class="btn-icon">
+                    <i class="fas fa-th"></i>
+                </button>
+                <button class="btn-icon">
+                    <i class="fab fa-facebook-messenger"></i>
+                </button>
+                <button class="btn-icon">
+                    <i class="fas fa-bell"></i>
+                </button>
+                <button class="btn-icon">
+                    <i class="fas fa-caret-down"></i>
+                </button>
+            </div>
+
+        </div>
+    </nav>
+
+    </nav>
+
+    <!-- main content -->
+    <div class="container-fluid main-container">
+        <div class="row">
+            
+            <!-- left sidebar -->
+            <div class="col-12 col-lg-3 left-sidebar">
+                <div class="sidebar-content">
+                    
+                    <a href="#" class="sidebar-item">
+                        <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="Profile" class="rounded-circle">
+                        <span>Ali Hassan</span>
+                    </a>
+                    
+                    <a href="#" class="sidebar-item">
+                        <i class="fas fa-user-friends text-primary"></i>
+                        <span>Friends</span>
+                    </a>
+                    
+                    <a href="#" class="sidebar-item">
+                        <i class="fas fa-users text-primary"></i>
+                        <span>Groups</span>
+                    </a>
+                    
+                    <a href="#" class="sidebar-item">
+                        <i class="fas fa-tv text-primary"></i>
+                        <span>Watch</span>
+                    </a>
+                    
+                    <a href="#" class="sidebar-item">
+                        <i class="fas fa-store text-primary"></i>
+                        <span>Marketplace</span>
+                    </a>
+                    
+                    <a href="#" class="sidebar-item">
+                        <i class="fas fa-clock text-primary"></i>
+                        <span>Memories</span>
+                    </a>
+                    
+                    <a href="#" class="sidebar-item">
+                        <i class="fas fa-bookmark text-primary"></i>
+                        <span>Saved</span>
+                    </a>
+                    
+                    <a href="#" class="sidebar-item">
+                        <i class="fas fa-flag text-primary"></i>
+                        <span>Pages</span>
+                    </a>
+                    
+                    <a href="#" class="sidebar-item">
+                        <i class="fas fa-calendar-alt text-primary"></i>
+                        <span>Events</span>
+                    </a>
+                    
+                    <a href="#" class="sidebar-item">
+                        <i class="fas fa-chevron-down"></i>
+                        <span>See More</span>
+                    </a>
+                    
+                    <hr class="my-3">
+                    
+                    <div class="sidebar-shortcuts">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <h6 class="text-muted mb-0">Your Shortcuts</h6>
+                        </div>
+                        
+                        <a href="#" class="sidebar-item">
+                            <img src="https://picsum.photos/seed/webdev/100" alt="Group" class="rounded">
+                            <span>Business Bytes Pakistan</span>
+                        </a>
+                        
+                        <a href="#" class="sidebar-item">
+                            <img src="https://picsum.photos/seed/javascript/100" alt="Group" class="rounded">
+                            <span>Starter Story</span>
+                        </a>
+                        
+                        <a href="#" class="sidebar-item">
+                            <img src="https://picsum.photos/seed/uxui/100" alt="Group" class="rounded">
+                            <span>The Collection Boys</span>
+                        </a>
+                        
+                        <a href="#" class="sidebar-item">
+                            <img src="https://picsum.photos/seed/react/100" alt="Group" class="rounded">
+                            <span>PSX Community</span>
+                        </a>
+                    </div>
+                    
+                </div>
+            </div>
+
+                </div>
+            </div>
+
+            <!-- center feed -->
+            <div class="col-12 col-lg-6 feed-section">
+                
+                <!-- stories section -->
+                <div class="stories-container mb-3">
+                    <div class="story-card create-story">
+                        <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="Your story" class="story-bg">
+                        <div class="create-story-content">
+                            <div class="create-icon">
+                                <i class="fas fa-plus"></i>
+                            </div>
+                            <span>Create Story</span>
+                        </div>
+                    </div>
+                    
+                    <div class="story-card">
+                        <img src="https://picsum.photos/seed/story1/120/200" alt="Story" class="story-bg">
+                        <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="User" class="story-avatar">
+                        <span class="story-name">Ayesha Malik</span>
+                    </div>
+                    
+                    <div class="story-card">
+                        <img src="https://picsum.photos/seed/story2/120/200" alt="Story" class="story-bg">
+                        <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="User" class="story-avatar">
+                        <span class="story-name">Bilal Ahmed</span>
+                    </div>
+                    
+                    <div class="story-card">
+                        <img src="https://picsum.photos/seed/story3/120/200" alt="Story" class="story-bg">
+                        <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="User" class="story-avatar">
+                        <span class="story-name">Fatima Raza</span>
+                    </div>
+                    
+                    <div class="story-card">
+                        <img src="https://picsum.photos/seed/story4/120/200" alt="Story" class="story-bg">
+                        <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="User" class="story-avatar">
+                        <span class="story-name">Hassan Ali</span>
+                    </div>
+                </div>
+
+                <!-- create post box -->
+                <div class="card create-post-card mb-3">
+                    <div class="card-body">
+                        <div class="d-flex align-items-center mb-3">
+                            <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="Profile" class="rounded-circle me-2">
+                            <input type="text" class="form-control rounded-pill post-input" placeholder="What's on your mind, Ali?">
+                        </div>
+                        <hr>
+                        <div class="d-flex justify-content-around">
+                            <button class="btn post-action-btn">
+                                <i class="fas fa-video text-danger"></i>
+                                <span>Live Video</span>
+                            </button>
+                            <button class="btn post-action-btn">
+                                <i class="fas fa-images text-success"></i>
+                                <span>Photo/Video</span>
+                            </button>
+                            <button class="btn post-action-btn">
+                                <i class="fas fa-smile text-warning"></i>
+                                <span>Feeling/Activity</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- post feed -->
+                <div class="card post-card mb-3">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div class="d-flex">
+                                <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="User" class="rounded-circle me-2">
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Zainab Hassan</h6>
+                                    <small class="text-muted">2h · <i class="fas fa-globe-americas"></i></small>
+                                </div>
+                            </div>
+                            <button class="btn btn-light btn-sm rounded-circle">
+                                <i class="fas fa-ellipsis-h"></i>
+                            </button>
+                        </div>
+                        <p class="mb-3">Visited the beautiful city of Lahore today!</p>
+                        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB5qW79PXgnA517GkddoPjsnWSZDwRRkCYnw&s" alt="Post content" class="img-fluid rounded mb-3">
+                        
+                        <div class="d-flex justify-content-between align-items-center mb-2 px-2">
+                            <div class="d-flex align-items-center">
+                                <span class="reaction-icons">
+                                    <i class="fas fa-thumbs-up text-primary"></i>
+                                    <i class="fas fa-heart text-danger"></i>
+                                </span>
+                                <small class="text-muted ms-2">501</small>
+                            </div>
+                            <div>
+                                <small class="text-muted me-2">15 Comments</small>
+                                <small class="text-muted">12 Shares</small>
+                            </div>
+                        </div>
+                        
+                        <hr>
+                        
+                        <div class="d-flex justify-content-around">
+                            <button class="btn post-reaction-btn">
+                                <i class="far fa-thumbs-up"></i>
+                                <span>Like</span>
+                            </button>
+                            <button class="btn post-reaction-btn">
+                                <i class="far fa-comment"></i>
+                                <span>Comment</span>
+                            </button>
+                            <button class="btn post-reaction-btn">
+                                <i class="far fa-share-square"></i>
+                                <span>Share</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- post 2 -->
+                <div class="card post-card mb-3">
+                    <div class="card-body">
+                        <div class="d-flex justify-content-between align-items-start mb-3">
+                            <div class="d-flex">
+                                <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="User" class="rounded-circle me-2">
+                                <div>
+                                    <h6 class="mb-0 fw-bold">Omar Farooq</h6>
+                                    <small class="text-muted">3h · <i class="fas fa-globe-americas"></i></small>
+                                </div>
+                            </div>
+                            <button class="btn btn-light btn-sm rounded-circle">
+                                <i class="fas fa-ellipsis-h"></i>
+                            </button>
+                        </div>
+                        <p class="mb-3">Stunning view from Margalla Hills today! MashaAllah</p>
+                        <img src="https://cdn-blog.zameen.com/blog/wp-content/uploads/2019/04/cover-image-1-3.jpg" alt="Image" class="img-fluid rounded mb-3">
+                        
+                        <div class="d-flex justify-content-between align-items-center mb-2 px-2">
+                            <div class="d-flex align-items-center">
+                                <span class="reaction-icons">
+                                    <i class="fas fa-thumbs-up text-primary"></i>
+                                    <i class="fas fa-heart text-danger"></i>
+                                    <i class="fas fa-grin-squint text-warning"></i>
+                                </span>
+                                <small class="text-muted ms-2">216</small>
+                            </div>
+                            <div>
+                                <small class="text-muted me-2">32 Comments</small>
+                                <small class="text-muted">12 Shares</small>
+                            </div>
+                        </div>
+                        
+                        <hr>
+                        
+                        <div class="d-flex justify-content-around">
+                            <button class="btn post-reaction-btn">
+                                <i class="far fa-thumbs-up"></i>
+                                <span>Like</span>
+                            </button>
+                            <button class="btn post-reaction-btn">
+                                <i class="far fa-comment"></i>
+                                <span>Comment</span>
+                            </button>
+                            <button class="btn post-reaction-btn">
+                                <i class="far fa-share-square"></i>
+                                <span>Share</span>
+                            </button>
+                        </div>
+                    </div>
+                </div>
+
+            </div>            </div>
+
+            <!-- right sidebar -->
+            <div class="col-12 col-lg-3 right-sidebar d-none d-lg-block">
+                <div class="sidebar-content">
+                    
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h6 class="text-muted mb-0">Sponsored</h6>
+                    </div>
+                    
+                    <a href="#" class="sponsored-item mb-3">
+                        <img src="https://picsum.photos/seed/ad1/100" alt="Ad" class="rounded">
+                        <div>
+                            <p class="mb-0 fw-semibold">Shop Now</p>
+                            <small class="text-muted">sponsored.com</small>
+                        </div>
+                    </a>
+                    
+                    <hr>
+                    
+                    <div class="d-flex justify-content-between align-items-center mb-3">
+                        <h6 class="text-muted mb-0">Contacts</h6>
+                        <div class="contacts-icons">
+                            <i class="fas fa-video"></i>
+                            <i class="fas fa-search"></i>
+                            <i class="fas fa-ellipsis-h"></i>
+                        </div>
+                    </div>
+                    
+                    <a href="#" class="contact-item">
+                        <div class="position-relative">
+                            <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="Contact" class="rounded-circle">
+                            <span class="online-status"></span>
+                        </div>
+                        <span>Imran Sheikh</span>
+                    </a>
+                    
+                    <a href="#" class="contact-item">
+                        <div class="position-relative">
+                            <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="Contact" class="rounded-circle">
+                            <span class="online-status"></span>
+                        </div>
+                        <span>Sana Tariq</span>
+                    </a>
+                    
+                    <a href="#" class="contact-item">
+                        <div class="position-relative">
+                            <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="Contact" class="rounded-circle">
+                            <span class="online-status"></span>
+                        </div>
+                        <span>Faisal Iqbal</span>
+                    </a>
+                    
+                    <a href="#" class="contact-item">
+                        <div class="position-relative">
+                            <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="Contact" class="rounded-circle">
+                            <span class="online-status"></span>
+                        </div>
+                        <span>Kamran Siddiqui</span>
+                    </a>
+                    
+                    <a href="#" class="contact-item">
+                        <div class="position-relative">
+                            <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="Contact" class="rounded-circle">
+                            <span class="online-status"></span>
+                        </div>
+                        <span>Maryam Khan</span>
+                    </a>
+                    
+                    <a href="#" class="contact-item">
+                        <div class="position-relative">
+                            <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="Contact" class="rounded-circle">
+                            <span class="online-status"></span>
+                        </div>
+                        <span>Asad Malik</span>
+                    </a>
+                    
+                    <a href="#" class="contact-item">
+                        <div class="position-relative">
+                            <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="Contact" class="rounded-circle">
+                            <span class="online-status"></span>
+                        </div>
+                        <span>Hamza Aziz</span>
+                    </a>
+                    
+                    <a href="#" class="contact-item">
+                        <div class="position-relative">
+                            <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="Contact" class="rounded-circle">
+                            <span class="online-status"></span>
+                        </div>
+                        <span>Tariq Hussain</span>
+                    </a>
+                    
+                    <a href="#" class="contact-item">
+                        <div class="position-relative">
+                            <img src="https://thumbs.dreamstime.com/b/default-avatar-photo-placeholder-profile-picture-default-avatar-photo-placeholder-profile-picture-eps-file-easy-to-edit-125707135.jpg" alt="Contact" class="rounded-circle">
+                            <span class="online-status"></span>
+                        </div>
+                        <span>Nida Zahid</span>
+                    </a>
+                    
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>

@@ -1,0 +1,197 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Segoe UI Historic', 'Segoe UI', Helvetica, Arial, sans-serif;
+    background-color: #FFFFFF;
+    color: #1c1e21;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Navbar styling */
+.navbar {
+    background-color: transparent;
+    box-shadow: none;
+}
+
+.navbar-brand img {
+    height: 56px;
+}
+
+/* Main container layout */
+.main-container {
+    flex: 1;
+    display: flex;
+    align-items: center;
+    padding: 20px 0;
+    min-height: calc(100vh - 200px);
+}
+
+/* Left section with hero image */
+.left-section {
+    position: relative;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+}
+
+.hero-image {
+    max-width: 100%;
+    height: auto;
+    width: 800px;
+}
+
+.tagline-wrapper {
+    position: absolute;
+    bottom: 80px;
+    left: 60px;
+    z-index: 2;
+    max-width: 230px;
+}
+
+.tagline {
+    font-size: 56px;
+    font-weight: 900;
+    line-height: 1.1;
+    color: #000;
+    margin: 0;
+    text-align: left;
+}
+
+/* Right section with login form */
+.right-section {
+    padding: 70px;
+    border-left: 2px solid #dadde1;
+}
+
+.login-card {
+    width: 100%;
+}
+
+.login-heading {
+    font-size: 18px;
+    font-weight: 800;
+    text-align: left;
+}
+
+.custom-input {
+    padding: 14px 16px;
+    font-size: 18px;
+    border: 1px solid #dddfe2;
+    border-radius: 12px;
+    transition: border-color 0.2s;
+}
+
+.custom-input:focus {
+    border-color: #000;
+}
+
+.custom-input::placeholder {
+    color: #8a8d91;
+}
+
+/* Login button styling */
+.login-btn {
+    padding: 10px 16px;
+    font-size: 18px;
+    font-weight: 600;
+    background-color: #1877F2;
+    border: none;
+    border-radius: 50px;
+    transition: background-color 0.2s;
+}
+
+.login-btn:hover {
+    background-color: #166FE5;
+}
+
+.forgot-password {
+    color: #1877F2;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+.forgot-password:hover {
+    text-decoration: underline;
+}
+
+/* Create account button */
+.create-account-btn {
+    margin-top: 20px;
+    padding: 10px 32px;
+    font-size: 17px;
+    font-weight: 600;
+    background-color: transparent;
+    border: 1px solid #1877F2;
+    border-radius: 50px;
+    color: #1877F2;
+    transition: all 0.2s;
+    width: 100%;
+}
+
+.create-account-btn:hover {
+    background-color: #f0f0f0;
+    border-color: #1877F2;
+    color: #1877F2;
+}
+
+.meta-logo {
+    width: 80px;
+    height: auto;
+}
+
+/* Footer styling */
+.footer {
+    background-color: #fff;
+    padding: 20px 0;
+    border-top: 2px solid #dadde1;
+}
+
+.footer-languages {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px 15px;
+}
+
+.footer-languages a {
+    color: #8a8d91;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.footer-languages a:hover {
+    text-decoration: underline;
+}
+
+.footer-languages .add-language {
+    color: #8a8d91;
+    font-weight: 600;
+}
+
+.footer-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px 15px;
+}
+
+.footer-links a {
+    color: #8a8d91;
+    text-decoration: none;
+    font-size: 15px;
+}
+
+.footer-links a:hover {
+    text-decoration: underline;
+}
+
+.footer-copyright {
+    color: #8a8d91;
+    font-size: 15px;
+}
